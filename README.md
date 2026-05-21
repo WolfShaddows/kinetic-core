@@ -10,7 +10,7 @@ El software opera de forma local, descentralizada y air-gapped (aislado de inter
 
 ---
 
-## Hito de Validación Empírica
+## Validación
 
 Durante los tests de estrés y agotamiento del Módulo B, la arquitectura demostró estabilidad absoluta registrando:
 
